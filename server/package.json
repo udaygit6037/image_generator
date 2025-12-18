@@ -1,0 +1,17 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "backend for image generator",
+  "keywords": [
+    "javascript",
+    "node",
+    "express"
+  ],
+  "license": "ISC",
+  "author": "uday nayak",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
